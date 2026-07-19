@@ -1,0 +1,151 @@
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:50px 50px;
+    background-color:#382323;
+
+}
+
+nav{
+
+    width:98%;
+    height:90px;
+
+    margin:20px auto;
+
+    background:rgba(255,255,255,.05);
+
+    border:1px solid rgba(255,255,255,.15);
+
+    border-radius:50px;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:0 50px;
+
+    backdrop-filter:blur(10px);
+}
+
+.logo img{
+    width:140px;
+}
+
+nav ul{
+
+    display:flex;
+    list-style:none;
+    gap:50px;
+}
+
+nav ul li a{
+
+    text-decoration:none;
+    color:white;
+    font-size:20px;
+    font-weight:bold;
+}
+
+.container{
+    display:flex;      
+    height:100vh;    
+}
+
+.left{
+    width:65%;
+    background-color:#171717;
+    color:white;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+}
+
+.right{
+    width:35%;
+    background-color:#171717;
+    color:white;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+}
+.left h1{
+     font-size:55px;
+    margin-bottom:15px;
+    color: rgb(255, 255, 255);
+
+}
+.left p{
+     font-size:35px;
+    margin-bottom:15px;
+    color: rgb(254, 250, 250);
+}
+.left p1{
+    font-size:19px;
+} 
+
+
+body{
+    background:#171717;
+    color:white;
+}
+
+.offer{
+    width:90%;
+    margin:70px auto;
+}
+
+.offer h5{
+    color:#e90505;
+    letter-spacing:3px;
+    margin-bottom:20px;
+}
+
+.offer h1{
+    font-size:70px;
+    font-weight:bold;
+    margin-bottom:60px;
+}
+
+.cards{
+    display:flex;
+    gap:40px;
+}
+
+.card{
+    flex:1;
+    border:1px solid #333;
+    padding:50px;
+    background:#1c1c1c;
+    transition:.3s;
+}
+
+
+
+.card h2{
+    font-size:40px;
+    margin-bottom:25px;
+}
+
+.card p{
+    color:#cfcfcf;
+    line-height:1.8;
+    font-size:20px;
+    margin-bottom:50px;
+}
+
+
+
